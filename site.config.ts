@@ -1,7 +1,7 @@
 export const config = {
   title: "Kitten Countdown",
 
-  endsAt: "2026-11-25T21:00:00-07:00",
+  endsAt: "2026-12-23T23:00:00-08:00",
 
   doneMessage: "Kitten party!",
 
